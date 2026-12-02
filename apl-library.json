@@ -1,0 +1,18 @@
+{
+  "name": "traitlets",
+  "version": "1.0.0",
+  "title": "مكتبة traitlets للغة APL",
+  "description": "خصائص مُعرّفة للإعدادات. كلمات عربية للغة APL تلف حزمة traitlets.",
+  "entry": "traitlets_funcs.py",
+  "license": "PSF-2.0",
+  "python": ">=3.9",
+  "requires": [
+    "traitlets"
+  ],
+  "keywords": [
+    "apl",
+    "arabic",
+    "traitlets"
+  ],
+  "homepage": "https://github.com/AmmarBasha2011/apl-traitlets"
+}
